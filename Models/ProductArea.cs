@@ -1,11 +1,13 @@
 namespace FeatureRequestForum.Models;
+using System.ComponentModel.DataAnnotations;
 
-enum ProductAreas
+public enum ProductArea
 {
-    POS = 0,
-    Online = 1,
-    PocketPad = 2,
-    PocketStock = 3,
-    Loyalty = 4,
-    Other = 5
+    [Display(Name = "POS")]POS = 0,
+    [Display(Name = "Online")]Online = 1,
+    [Display(Name = "PocketPad")]PocketPad = 2,
+    [Display(Name = "PocketStock")]PocketStock = 3,
+    [Display(Name = "Loyalty")]Loyalty = 4,
+    [Display(Name = "IKM")]IKM = 5,
+    [Display(Name = "Other")]Other = 6
 }
