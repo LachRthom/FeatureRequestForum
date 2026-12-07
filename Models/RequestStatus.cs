@@ -1,6 +1,7 @@
 namespace FeatureRequestForum.Models;
 using System.ComponentModel.DataAnnotations;
 
+// This enum represents the different statuses that a feature request can have.
 public enum RequestStatus
 {
     New = 0,

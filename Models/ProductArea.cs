@@ -1,6 +1,7 @@
 namespace FeatureRequestForum.Models;
 using System.ComponentModel.DataAnnotations;
 
+// This enum represents the different product areas that a feature request can belong to.
 public enum ProductArea
 {
     [Display(Name = "POS")]POS = 0,
