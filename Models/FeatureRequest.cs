@@ -23,7 +23,7 @@ public class FeatureRequest
     [Display(Name = "Product area")]
     public ProductArea ProductArea { get; set; } = ProductArea.Other;
 
-    // Replace with real user details once authentication is added (Lesson 7).
+    // Replace with real user details once authentication is added.
     // Source TBC: Microsoft 365, HubSpot or ServicePortal. Same applies to Comment.
     public string CreatedBy { get; set; } = string.Empty;
 

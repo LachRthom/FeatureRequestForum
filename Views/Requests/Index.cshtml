@@ -1,0 +1,43 @@
+@model IEnumerable<FeatureRequest>
+
+@{
+    ViewData["Title"] = "Feature requests";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h1 class="mb-0">Feature requests</h1>
+    <a asp-action="Create" class="btn btn-primary">New request</a>
+</div>
+
+@if (!Model.Any())
+{
+    <div class="alert alert-info">
+        No requests yet. Be the first to <a asp-action="Create">submit one</a>.
+    </div>
+}
+else
+{
+    <table class="table table-hover align-middle">
+        <thead>
+            <tr>
+                <th>Title</th>
+                <th>Product area</th>
+                <th>Status</th>
+                <th class="text-end">Votes</th>
+                <th>Created</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var request in Model)
+            {
+                <tr>
+                    <td>@request.Title</td>
+                    <td>@request.ProductArea</td>
+                    <td><span class="badge bg-secondary">@request.Status</span></td>
+                    <td class="text-end">@request.VoteCount</td>
+                    <td>@request.CreatedAt.ToLocalTime().ToString("dd/MM/yyyy")</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
